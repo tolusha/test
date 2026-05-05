@@ -1,0 +1,6 @@
+schemaVersion: 2.3.0
+components:
+  - name: tools
+    container:
+      image: 'quay.io/devfile/universal-developer-image:ubi9-latest'
+
